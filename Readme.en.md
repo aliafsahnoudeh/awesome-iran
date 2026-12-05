@@ -20,6 +20,7 @@ A collection of projects about Iran — its culture, literature, Persian languag
 ### Web Applications
 
 - [Shahnameh Doulingo Web](https://shahname.vercel.app/): Reading and learning about Shahnameh in Doulingo style.
+- [Finglish](https://learnfinglish.com/): Spoken Persian course in English letters with native audio on every word; Module 1 free with no signup, then paid.
 
 ### Mobile Apps
 

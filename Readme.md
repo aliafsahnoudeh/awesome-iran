@@ -20,6 +20,7 @@ English version: [Readme.en.md](Readme.en.md)
 ### برنامه‌های وب
 
 - [Shahnameh Doulingo Web](https://shahname.vercel.app/): خوانش و یادگیری شاهنامه به سبک دولینگو.
+- [Finglish](https://learnfinglish.com/): دوره آموزش فارسی محاوره‌ای با حروف انگلیسی و صدای گوینده بومی برای هر کلمه؛ ماژول ۱ رایگان و بدون ثبت‌نام، سپس پولی.
 
 ### برنامه‌های موبایل
 
